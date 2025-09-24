@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Student Registration Form</title>
+</head>
+<body>
+
+    <h2>University Student Registration Form</h2>
+
+    <form action="cat2.php" method="GET">
+        <fieldset>
+            <legend>Personal and Academic Information</legend>
+
+            <!-- Full Name -->
+            <label for="full_name">Full Name:</label>
+            <input type="text" id="full_name" name="full_name" required>
+            <br><br>
+
+            <!-- Date of Birth -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <!-- Age -->
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="17" max="100" required>
+            <br><br>
+
+            <!-- Gender -->
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+            <br><br>
+
+            <!-- Program Enrolled -->
+            <label for="program">Program Enrolled:</label>
+            <select id="program" name="program" required>
+                <option value="">Select Program</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Information Technology">Information Technology</option>
+                <option value="Business Administration">Business Administration</option>
+            </select>
+            <br><br>
+
+            <!-- Student ID -->
+            <label for="student_id">Student ID:</label>
+            <input type="text" id="student_id" name="student_id" required>
+            <br><br>
+
+            <!-- University Email -->
+            <label for="email">University Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <!-- Phone Number -->
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required>
+            <br><br>
+
+            <!-- Year of Study -->
+            <label for="year_of_study">Year of Study:</label>
+            <select id="year_of_study" name="year_of_study" required>
+                <option value="">Select Year</option>
+                <option value="First Year">First Year</option>
+                <option value="Second Year">Second Year</option>
+                <option value="Third Year">Third Year</option>
+                <option value="Fourth Year">Fourth Year</option>
+            </select>
+            <br><br>
+
+            <!-- Extra-curricular Activities -->
+            <label>Extra-curricular Activities:</label><br>
+            <input type="checkbox" name="activities[]" value="Sports"> Sports
+            <input type="checkbox" name="activities[]" value="Culture"> Culture
+            <input type="checkbox" name="activities[]" value="Debate"> Debate
+            <br><br>
+
+            <!-- Hostel Accommodation -->
+            <label>Hostel Accommodation:</label>
+            <input type="radio" id="hostel_yes" name="hostel" value="Yes" required> <label for="hostel_yes">Yes</label>
+            <input type="radio" id="hostel_no" name="hostel" value="No" required> <label for="hostel_no">No</label>
+            <br><br>
+
+            <!-- Submit Button -->
+            <button type="submit">Register</button>
+        </fieldset>
+    </form>
+
+</body>
+</html>
